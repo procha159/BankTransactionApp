@@ -1,0 +1,45 @@
+.card {
+  max-width: 26rem;
+  margin-inline: auto;
+}
+
+p {
+  margin: 0 0 1.5rem;
+  color: var(--color-text-muted);
+}
+
+form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+select,
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+  border-radius: 0.25rem;
+}
+
+select {
+  color: inherit;
+  background: var(--color-surface);
+  border: 1px solid var(--color-text-muted);
+}
+
+button {
+  font-weight: 600;
+  color: var(--color-on-brand);
+  cursor: pointer;
+  background: var(--color-brand);
+  border: 0;
+}
+
+.error {
+  min-height: 1.5rem;
+  color: var(--color-error);
+}
