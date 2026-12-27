@@ -1,0 +1,30 @@
+@let role = loginForm.role();
+@let showError = role.touched() && role.invalid();
+
+<section class="card">
+  <h1>Welcome</h1>
+  <p>Submit and approve bank transactions.</p>
+
+  <form [formRoot]="loginForm">
+    <label for="user">User</label>
+    <select
+      id="user"
+      [formField]="loginForm.role"
+      [attr.aria-invalid]="showError"
+      [attr.aria-describedby]="showError ? 'user-error' : null"
+    >
+      <option value="">Select a user</option>
+      @for (user of users; track user.role) {
+        <option [value]="user.role">{{ user.name }}</option>
+      }
+    </select>
+
+    <div id="user-error" class="error" role="alert">
+      @if (showError) {
+        {{ role.errors()[0].message }}
+      }
+    </div>
+
+    <button type="submit">Log in</button>
+  </form>
+</section>

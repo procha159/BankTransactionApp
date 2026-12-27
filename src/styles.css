@@ -1,1 +1,38 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --color-background: #f3f5f8;
+  --color-surface: #ffffff;
+  --color-border: #d5dbe3;
+  --color-text: #1b2430;
+  --color-text-muted: #4d5a6a;
+  --color-brand: #17456b;
+  --color-on-brand: #ffffff;
+  --color-error: #b3261e;
+
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+  line-height: 1.2;
+}
+
+.card {
+  padding: 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+}

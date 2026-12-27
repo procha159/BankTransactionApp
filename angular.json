@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "ProductiveApp": {
+    "BankTransactionApp": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "ProductiveApp:build:production"
+              "buildTarget": "BankTransactionApp:build:production"
             },
             "development": {
-              "buildTarget": "ProductiveApp:build:development"
+              "buildTarget": "BankTransactionApp:build:development"
             }
           },
           "defaultConfiguration": "development"
